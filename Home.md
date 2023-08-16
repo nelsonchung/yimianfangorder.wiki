@@ -11,6 +11,16 @@
 
 ## Release 
 
+0.0.3
+
+https://www.icloud.com/iclouddrive/029Y7Y6MvjT2YV8qRANSkDB4A#yimianfang-0.0.3
+
+    1. 使用者登入: 新增菜單
+    2. 使用者登入: 可以進入點餐
+    3. 老闆登入: 顯示點餐，顯示日結，顯示月結
+    4. 老闆登入:顯示點餐資訊，不同人點餐，之間用-------隔開
+    5. 老闆登入:可以進入老闆模式查看菜單
+
 0.0.2
 
 https://www.icloud.com/iclouddrive/0b5GlosIbBailvnogi_gKTnRA#yimianfang-0.0.2
