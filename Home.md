@@ -13,6 +13,12 @@
 
 ## Release 
 
+0.0.4
+
+https://www.icloud.com/iclouddrive/03bMee4rRbNSmjWAcmlzrVamw#yimianfang-0.0.4
+
+    1. 月結功能：顯示每日金額，顯示每月金額
+
 0.0.3
 
 https://www.icloud.com/iclouddrive/029Y7Y6MvjT2YV8qRANSkDB4A#yimianfang-0.0.3
