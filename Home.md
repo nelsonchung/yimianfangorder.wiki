@@ -43,7 +43,12 @@ https://www.icloud.com/iclouddrive/0b5GlosIbBailvnogi_gKTnRA#yimianfang-0.0.2
 
 ## 如何使用
 
+### 主畫面
+
+https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/main_page.PNG
+
 ### 顧客模式
+
 
 
 ### 老闆模式
