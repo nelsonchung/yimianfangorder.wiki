@@ -45,10 +45,18 @@ https://www.icloud.com/iclouddrive/0b5GlosIbBailvnogi_gKTnRA#yimianfang-0.0.2
 
 ### 主畫面
 
-https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/main_page.PNG
+[主畫面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/main_page.PNG)
 
 ### 顧客模式
 
 
+[訂餐頁面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/order_page.PNG)
+
 
 ### 老闆模式
+
+[點餐資訊頁面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/show_order_page.PNG)
+
+[日結頁面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/show_order_by_daily_page.PNG)
+
+[月結頁面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/show_order_by_monthly_page.PNG)
