@@ -55,8 +55,14 @@ https://www.icloud.com/iclouddrive/0b5GlosIbBailvnogi_gKTnRA#yimianfang-0.0.2
 
 ### 老闆模式
 
-![點餐資訊頁面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/show_order_page.PNG)
+顧客點餐資訊
+
+![顧客點餐資訊頁面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/show_order_page.PNG)
+
+日結
 
 ![日結頁面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/show_order_by_daily_page.PNG)
+
+月結
 
 ![月結頁面](https://github.com/nelsonchung/yimianfangorder/blob/main/githubwiki/show_order_by_monthly_page.PNG)
