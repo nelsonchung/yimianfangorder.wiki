@@ -12,6 +12,14 @@
 3. 菜單可能可以分類比較好看?
 
 ## Release 
+
+0.0.7
+
+https://www.icloud.com/iclouddrive/060OFw4RehkhfaQpFcfjF0tew#yimianfang-0.0.7
+
+    1. 字型大小調整原本+2pt
+    2. 菜單選項加上Srollbar
+
 0.0.6
 
     1. 修正總金額重複出現問題
