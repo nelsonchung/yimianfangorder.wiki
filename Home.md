@@ -15,6 +15,9 @@
 
 0.0.7
 
+Full version: https://www.icloud.com/iclouddrive/090n2VQ0_cctZhNtFG0aPbkbg#yimianfang-0.0.7-full
+
+
 https://www.icloud.com/iclouddrive/060OFw4RehkhfaQpFcfjF0tew#yimianfang-0.0.7
 
     1. 字型大小調整原本+2pt
